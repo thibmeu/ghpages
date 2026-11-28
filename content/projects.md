@@ -26,7 +26,7 @@ A site I built to explain [Oblivious HTTP](https://ohttp.info) (RFC 9458): routi
 
 ## tsanparency
 
-A TypeScript implementation of the IETF Key Transparency protocol.
+I built tsanparency, a TypeScript implementation of Key Transparency, which helps people verify the public keys they use to contact each other.
 
 [Link](https://github.com/thibmeu/tsanparency)
 
