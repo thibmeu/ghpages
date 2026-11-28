@@ -2,9 +2,9 @@
 title: Projects
 ---
 
-[dee](#dee) · [ohttp.info](#ohttpinfo) · [Colours](#colours-side-by-side)
+[dee](#dee) · [ohttp.info](#ohttpinfo) · [tsanparency](#tsanparency) · [Colours](#colours-side-by-side)
 
-I build cryptography tools. [dee](https://github.com/thibmeu/drand-rs) is a drand client with timelock encryption; [ohttp.info](https://ohttp.info) is an explainer for Oblivious HTTP.
+I build cryptography tools. [dee](https://github.com/thibmeu/drand-rs) is a drand client with timelock encryption. [ohttp.info](https://ohttp.info) explains Oblivious HTTP.
 
 ## dee
 
@@ -23,6 +23,12 @@ A site I built to explain [Oblivious HTTP](https://ohttp.info) (RFC 9458): routi
 
 [Link](https://ohttp.info)
 
+
+## tsanparency
+
+A TypeScript implementation of the IETF Key Transparency protocol.
+
+[Link](https://github.com/thibmeu/tsanparency)
 
 ## Colours side by side
 

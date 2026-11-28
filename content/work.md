@@ -8,14 +8,15 @@ At Cloudflare I work on Privacy Pass and bot authentication. At the IETF, I writ
 
 ## IETF
 
-I chair the [Open Cloud Mesh (OCM)](https://datatracker.ietf.org/wg/ocm/about/) working group, standardising federated file sharing across organisations. At the W3C, I co-chaired [PACT](https://pactworkshop.com/), the workshop on private access control.
+I chair the [Open Cloud Mesh (OCM)](https://datatracker.ietf.org/wg/ocm/about/) working group, standardising federated file sharing across organisations. I co-chaired the W3C [PACT](https://pactworkshop.com/) workshop on private access control. At the IETF, I work on [MOLE](https://datatracker.ietf.org/wg/mole/about/), a proposed working group on using anonymous credentials to manage access, including rate limits, without tracking users across requests.
 
-* [HTTP Message Signatures for Automated Traffic](https://datatracker.ietf.org/doc/draft-meunier-webbotauth-httpsig-protocol/) — draft-meunier-webbotauth-httpsig-protocol
+* [HTTP Message Signatures for Automated Traffic](https://datatracker.ietf.org/doc/draft-ietf-webbotauth-httpsig-protocol/) — draft-ietf-webbotauth-httpsig-protocol
 * [Registry and Signature Agent Card for Web Bot Auth](https://datatracker.ietf.org/doc/draft-meunier-webbotauth-registry/) — draft-meunier-webbotauth-registry
-* [Moderation of unLinkable Endorsements (MoLE) Architecture](https://datatracker.ietf.org/doc/draft-jms-mole-architecture/) - draft-jms-mole-architecture
-* [MoLE HTTP Transport](https://datatracker.ietf.org/doc/draft-jms-mole-http-transport/) - draft-jms-mole-http-transport
-* [MoLE Protocols](https://datatracker.ietf.org/doc/draft-jms-mole-protocols/) - draft-jms-mole-protocols
-* [Batched Token Issuance Protocol](https://datatracker.ietf.org/doc/draft-ietf-privacypass-batched-tokens/) — draft-ietf-privacypass-batched-tokens (Submitted for Publication)
+* [Moderation of unLinkable Endorsements (MOLE) Architecture](https://datatracker.ietf.org/doc/draft-jms-mole-architecture/) — draft-jms-mole-architecture
+* [MOLE HTTP Transport](https://datatracker.ietf.org/doc/draft-jms-mole-http-transport/) — draft-jms-mole-http-transport
+* [MOLE Protocols](https://datatracker.ietf.org/doc/draft-jms-mole-protocols/) — draft-jms-mole-protocols
+* [PACE: Capability Management for Agents](https://datatracker.ietf.org/doc/draft-meunier-webbotauth-capacity-management/) — draft-meunier-webbotauth-capacity-management
+* [Batched Token Issuance Protocol](https://datatracker.ietf.org/doc/draft-ietf-privacypass-batched-tokens/) — draft-ietf-privacypass-batched-tokens
 * [Privacy Pass Reverse Flow](https://datatracker.ietf.org/doc/draft-meunier-privacypass-reverse-flow/) — draft-meunier-privacypass-reverse-flow
 
 More on the [IETF Datatracker](https://datatracker.ietf.org/person/ot-ietf@thibault.uk).
